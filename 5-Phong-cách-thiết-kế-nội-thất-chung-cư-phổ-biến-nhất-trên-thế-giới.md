@@ -1,0 +1,11 @@
+**Thiết kế nội thất chung cư luôn là vấn đề được nhiều người quan tâm. Những căn hộ chung cư đảm bảo mang đến cuộc sống ấm no, hạnh phúc cho mọi gia đình. Khi thiết kế nội thất căn hộ bạn cũng cần quan tâm đến 2 điều quan trọng nhất là ý tưởng và tối ưu không gian sử dụng. Trong bài viết này, HomeXinh xin giới thiệu đến các bạn 5 phong cách thiết kế nội thất chung cư phổ biến nhất trên thế giới hiện nay.**
+## 1. Phong cách Scandinavian
+Trong các căn hộ chung cư ở Châu Âu thì phong cách này được ưa thích bậc nhất. Phong cách Scandinavian nhẹ nhàng, nhưng đầy tinh tế. Phong cách này nổi bật với những họa tiết trang trí độc đáo như vải vóc, tranh ảnh kèm tone màu trắng kem hoặc xám. Với phong cách [thiết kế nội thất chung cư](https://thietkehomexinh.com/thiet-ke-noi-that-chung-cu) này, căn nhà của bạn chắc chắn sẽ trở nên thông thoáng, rộng rãi và dịu mắt hơn.
+## 2. Phong cách Hàn Quốc
+Điểm độc đáo nhất trong những căn hộ mang phong cách Hàn Quốc là điểm nhấn. Tone màu trắng, vàng được sử dụng kết hợp với màu hồng, đỏ, nâu mang đến sự trẻ trung và năng động. Những căn hộ chung cư phong cách Hàn Quốc chủ yếu hướng tới sự tiện nghi và hiện đại cho không gian.
+## 3. Phong cách Nhật Bản
+Với phong cách Nhật Bản, sự tối giản (minimalism), thiên nhiên và màu sắc trung tính là 3 yếu tố được coi trọng nhất. Với sự đơn giản, nhưng lại vừa đủ sự tinh tế, những thiết kế nội thất chung cư theo phong cách này sẽ giúp bạn có trải nghiệm sống cao cấp nhất. 
+## 4. Thiết kế chung cư phong cách Pháp
+Những thiết kế nội thất chung cư phong cách Pháp thường giao thoa giữa nét hiện đại và cổ điển. Dường như căn phòng của bạn được thổi nguồn sinh khí đầy quyền uy, cao quý. Màu sắc trung tính thường được sử dụng kết hợp với những món đồ cổ hoặc hoa văn độc đáo. Những bức tranh hay đồ trang trí mang đậm chất cổ điển mang đến một không gian hoàn hảo.
+## 5. Thiết kế nội thất chung cư phong cách Mỹ
+[Thiết kế nội thất](https://www.linkedin.com/in/thiet-ke-noi-that-home-xinh/) chung cư theo phong cách Mỹ có những đặc trưng cơ bản là: cửa kính ô lớn, ban công đón nắng, không gian ấm cúng, phóng khoáng. Kiến trúc nội thất theo phong  cách này cũng rất đa dạng chủ yếu là đương đại, truyền thống, tự nhiên, cổ điển, hiện đại và đồng quê.
